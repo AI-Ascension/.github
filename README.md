@@ -1,3 +1,5 @@
+![Icon of an open book with blank pages and a small golden shield on its spine, drawn with thick dark amber outlines on a flat paper-colored background](docs/images/banner.png)
+
 # AI-Ascension/.github
 
 Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.
