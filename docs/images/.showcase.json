@@ -1,0 +1,74 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "501959d26ee26cc7ea59f9b4ad09e8409625f64c0d128c1e753a362aa552f764",
+ "inputs": {
+  "description": "Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.",
+  "icon_sha256": "072247920043311f4eb07ac79b5b4768bdcb0138d8e654f70b8f144ff77b225b",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": null,
+  "owner": "AI-Ascension",
+  "repo": ".github",
+  "topics": [
+   "ai-ascension",
+   "community-health",
+   "contributing",
+   "github-organization",
+   "governance"
+  ],
+  "type": "github-profile",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 115532,
+   "chips": [
+    {
+     "box": [
+      520,
+      240.4,
+      148.7,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Contributing"
+    },
+    {
+     "box": [
+      680.7,
+      240.4,
+      137.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Issue forms"
+    },
+    {
+     "box": [
+      830.2,
+      240.4,
+      107.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Security"
+    }
+   ],
+   "fingerprint": "501959d26ee26cc7ea59f9b4ad09e8409625f64c0d128c1e753a362aa552f764",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1354466045,
+   "scale": 2,
+   "sha256": "3824e06a37d3105aefdaec9ca8c4e5106ca821c54ddda5cc8be15d5147df42fb"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
