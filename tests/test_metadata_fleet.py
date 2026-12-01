@@ -166,13 +166,7 @@ class FleetTests(unittest.TestCase):
             self.assertEqual('always()',step.get('if'),step.get('name'))
 
     def test_validation_suite_reads_the_checked_out_consumers(self):
-        """The credential-free suite must see the consumer locks it needs.
-
-        `test_standards_adoption` falls back to the checkout's parent when
-        STANDARDS_CONSUMER_ROOT is unset. The hosted consumer checkouts live
-        at `<workspace>/consumers`, so the discovery step must point there;
-        otherwise the suite errors out before asserting anything.
-        """
+        """Hosted discovery also checks the public locks at the configured root."""
         import yaml
         root=Path(__file__).resolve().parents[1]
         workflow=yaml.load((root/'.github/workflows/metadata-validation.yml').read_text(),Loader=yaml.BaseLoader)

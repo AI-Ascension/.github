@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "canonical_source": {
+    "repository": "AI-Ascension/.github",
+    "revision": "0123456789abcdef0123456789abcdef01234567",
+    "distribution": "local",
+    "published": false
+  },
+  "consumers": [
+    {
+      "repository": "AI-Ascension/example-map",
+      "lock_path": "standards.lock.json",
+      "lock_sha256": "066f73ce7f1667b8e58b2f7e90d95d27a897dc6d0bde36aacab8fa6ac2945f25",
+      "content_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "repository": "AI-Ascension/example-watchdog",
+      "lock_path": "standards.lock.json",
+      "lock_sha256": "066f73ce7f1667b8e58b2f7e90d95d27a897dc6d0bde36aacab8fa6ac2945f25",
+      "content_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
