@@ -1,0 +1,9 @@
+{
+  "source": {
+    "repository": "AI-Ascension/.github",
+    "commit": "0123456789abcdef0123456789abcdef01234567",
+    "distribution": "local",
+    "published": false,
+    "bundle_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}
