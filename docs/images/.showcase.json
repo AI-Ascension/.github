@@ -1,5 +1,41 @@
 {
  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.",
+   "icon_sha256": "072247920043311f4eb07ac79b5b4768bdcb0138d8e654f70b8f144ff77b225b",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "AI-Ascension",
+   "repo": ".github",
+   "topics": [
+    "ai-ascension",
+    "community-health",
+    "contributing",
+    "github-organization",
+    "governance"
+   ],
+   "type": "github-profile",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "f5e02886e667d690dbf486a4c7bd624c67778c404aabe971b66cd733c5902057"
+   },
+   "docs/images/banner.png": {
+    "sha256": "3824e06a37d3105aefdaec9ca8c4e5106ca821c54ddda5cc8be15d5147df42fb"
+   },
+   "docs/images/card.svg": {
+    "exempt": "exempt:no-card"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
  "fingerprint": "501959d26ee26cc7ea59f9b4ad09e8409625f64c0d128c1e753a362aa552f764",
  "inputs": {
   "description": "Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.",
@@ -66,6 +102,32 @@
    "repository_id": 1354466045,
    "scale": 2,
    "sha256": "3824e06a37d3105aefdaec9ca8c4e5106ca821c54ddda5cc8be15d5147df42fb"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "501959d26ee26cc7ea59f9b4ad09e8409625f64c0d128c1e753a362aa552f764",
+   "repository_id": 1354466045
+  }
+ },
+ "provenance": {
+  "fingerprint": "501959d26ee26cc7ea59f9b4ad09e8409625f64c0d128c1e753a362aa552f764",
+  "first_run_at": "2026-11-30T19:58:58Z",
+  "last_changed_at": "2026-11-30T19:58:58Z",
+  "last_run_at": "2026-11-30T19:58:58Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "AI-Ascension/.github",
+   "kind": "repo"
   }
  },
  "schema": 1,

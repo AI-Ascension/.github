@@ -1,6 +1,35 @@
-![Icon of an open book with blank pages and a small golden shield on its spine, drawn with thick dark amber outlines on a flat paper-colored background](docs/images/banner.png)
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt=".github by AI Ascension" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**AI Ascension** · [All repositories](https://github.com/AI-Ascension) · [Docs](docs/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # AI-Ascension/.github
+
+<!-- showcase:badges:start -->
+<!-- showcase:badges:generated sha256=9640e249b55cbb37702766c36a47c53b5c0fea9ca722df78d840792daed3285d -->
+![Language Python](https://img.shields.io/badge/language-Python-E39B3A)
+![Type GitHub profile](https://img.shields.io/badge/type-GitHub%20profile-F2B75C)
+![License MIT](https://img.shields.io/badge/license-MIT-64748B)
+[![CI](https://github.com/AI-Ascension/.github/actions/workflows/reusable-ci-pilot-consumer.yml/badge.svg)](https://github.com/AI-Ascension/.github/actions/workflows/reusable-ci-pilot-consumer.yml)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=5dab141245a492b9c75c94bfb4e4e180ec60a767a37b011e948031d6d8a862b4 -->
+**Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## About
 
 Contributor guide, issue forms, security policy, and shared standards for the AI-Ascension organization.
 
@@ -13,7 +42,16 @@ This repository holds the organization's default community health files. GitHub 
 every `AI-Ascension` repository that does not carry its own copy, and renders `profile/README.md`
 as the organization profile at <https://github.com/AI-Ascension>.
 
-## What lives here
+## Files
+
+| File | Purpose |
+|---|---|
+| `profile/README.md` | Organization profile shown at github.com/AI-Ascension |
+| `labels.yml` | Label standard (ct-std-v1) |
+
+## Notes
+
+### What lives here
 
 | Path | Purpose |
 | --- | --- |
@@ -46,3 +84,21 @@ MIT; see [`LICENSE`](LICENSE). Identity assets are original work of the project 
 by the same license.
 
 AI-Ascension is an independent project. It is not affiliated with or endorsed by Mega Crit or Valve and grants no rights to game files, assets, or marks. No game files are stored or distributed.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
